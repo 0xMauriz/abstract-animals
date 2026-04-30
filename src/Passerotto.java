@@ -1,4 +1,4 @@
-public class Passerotto extends AbstractAnimal {
+public class Passerotto extends AbstractAnimal implements IVolante {
 
     protected String specie;
 
@@ -24,6 +24,12 @@ public class Passerotto extends AbstractAnimal {
     public void getSpecie() {
 
         System.out.println("La specie di questo passerotto e' " + specie);
+
+    }
+
+    public void vola() {
+
+        System.out.println("Sto' volando!!!");
 
     }
 

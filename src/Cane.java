@@ -1,4 +1,4 @@
-public class Cane extends AbstractAnimal {
+public class Cane extends AbstractAnimal implements INuotante {
 
     protected String razza;
 
@@ -20,6 +20,12 @@ public class Cane extends AbstractAnimal {
 
     public void getRazza() {
         System.out.println("Questo cane è un " + razza);
+    }
+
+    public void nuota() {
+
+        System.out.println("Sto' nuotando!!!");
+
     }
 
 }

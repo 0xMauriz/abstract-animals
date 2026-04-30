@@ -1,4 +1,4 @@
-public class Delfino extends AbstractAnimal {
+public class Delfino extends AbstractAnimal implements INuotante {
 
     protected String specie;
 
@@ -24,7 +24,13 @@ public class Delfino extends AbstractAnimal {
 
     public void getSpecie() {
 
-        System.out.println("Questo delfino apartiene alla specie " + specie);
+        System.out.println("Questo delfino appartiene alla specie " + specie);
+
+    }
+
+    public void nuota() {
+
+        System.out.println("Sto' nuotando!!!");
 
     }
 

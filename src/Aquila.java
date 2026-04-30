@@ -1,4 +1,4 @@
-public class Aquila extends AbstractAnimal {
+public class Aquila extends AbstractAnimal implements IVolante {
 
     protected String specie;
 
@@ -24,6 +24,12 @@ public class Aquila extends AbstractAnimal {
     public void getSpecie() {
 
         System.out.println("Questa aquila appartiene alla specie " + specie);
+
+    }
+
+    public void vola() {
+
+        System.out.println("Sto' volando!!!");
 
     }
 

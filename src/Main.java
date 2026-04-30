@@ -38,6 +38,21 @@ public class Main {
         tursiopsTruncatus.mangia();
         tursiopsTruncatus.getSpecie();
 
+        // Vola o nuota?
+
+        faiNuotare(sanBernardo);
+        faiNuotare(tursiopsTruncatus);
+        faiVolare(aquilaChrysaetos);
+        faiVolare(passerDomesticus);
+
+    }
+
+    static void faiVolare(IVolante animale) {
+        animale.vola();
+    }
+
+    static void faiNuotare(INuotante animale) {
+        animale.nuota();
     }
 
 }
