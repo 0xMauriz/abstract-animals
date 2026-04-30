@@ -11,7 +11,7 @@ public class Passerotto extends AbstractAnimal {
 
     public void verso() {
 
-        System.out.println("Il passerotto " + verso);
+        System.out.println("Il passerotto fa' " + verso);
 
     }
 

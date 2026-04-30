@@ -11,7 +11,7 @@ public class Aquila extends AbstractAnimal {
 
     public void verso() {
 
-        System.out.println("L'aquila " + verso);
+        System.out.println("L'aquila fa' " + verso);
 
     }
 

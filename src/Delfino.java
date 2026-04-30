@@ -12,13 +12,13 @@ public class Delfino extends AbstractAnimal {
 
     public void verso() {
 
-        System.out.println("Questo delfino " + verso);
+        System.out.println("Il delfino fa' " + verso);
 
     }
 
     public void mangia() {
 
-        System.out.println("Questo delfino mangia " + cibo);
+        System.out.println("Il delfino mangia " + cibo);
 
     }
 
