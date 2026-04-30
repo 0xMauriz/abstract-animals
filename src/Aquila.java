@@ -1,0 +1,30 @@
+public class Aquila extends AbstractAnimal {
+
+    protected String specie;
+
+    public Aquila(String verso, String cibo, String specie) {
+        super(verso, cibo);
+
+        this.specie = specie;
+
+    }
+
+    public void verso() {
+
+        System.out.println("L'aquila " + verso);
+
+    }
+
+    public void mangia() {
+
+        System.out.println("L'aquila mangia " + cibo);
+
+    }
+
+    public void getSpecie() {
+
+        System.out.println("Questa aquila appartiene alla specie " + specie);
+
+    }
+
+}
